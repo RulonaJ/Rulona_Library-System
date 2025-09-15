@@ -1,0 +1,102 @@
+<script>
+// Part 1 
+
+// Task 1
+function welcomeLibrary() {
+  console.log("Welcome to the Library!");
+}
+
+// Task 2
+function booksInShelf() {
+  let fiction = 10;
+  let nonFiction = 7;
+  console.log(fiction + nonFiction);
+}
+
+// Task 3
+welcomeLibrary();
+booksInShelf();
+
+
+// Part 2 
+
+// Task 1
+function borrowBook(title = "Untitled Book", days) {
+  console.log(`Borrowed ${title} for ${days} days.`);
+}
+
+// Task 2
+borrowBook("1984", 14);
+borrowBook("The Hobbit", 7);
+borrowBook("Sapiens", 21);
+
+// Task 3 
+
+
+// Part 3 
+
+// Task 1
+function lateFee(daysLate) {
+  return daysLate * 2;
+}
+
+// Task 2
+let fee = lateFee(5);
+console.log(fee);
+
+// Task 3
+function isOverdue(daysBorrowed) {
+  return daysBorrowed > 14;
+}
+
+// Task 4
+console.log(isOverdue(10)); 
+console.log(isOverdue(20)); 
+
+
+// Part 4 – 
+
+// Task 1
+function multiplyPages(pagesPerDay, days) {
+  return pagesPerDay * days;
+}
+
+// Task 2
+function readingProgress(pagesPerDay, days) {
+  let totalPages = multiplyPages(pagesPerDay, days);
+  totalPages += 15; 
+  return totalPages;
+}
+
+// Task 3
+console.log(readingProgress(30, 5));
+
+
+// Part 5 
+
+// Task 1
+let libraryName = "City Library";
+
+// Task 2
+function printLibrary() {
+  console.log(libraryName);
+  let section = "History";
+  console.log(section);
+}
+
+printLibrary();
+
+// Task 3
+// console.log(section); // Error: section is not defined
+
+// Task 4
+// Base on my observation the variable 'section' is only inside the printLibrary function.
+// You can’t use it outside that function.
+// This shows that variables inside a function stay inside, they don’t work outside of it.
+
+
+// Part 6 
+
+console.log(bookCount); 
+var bookCount = 100;
+</script>
